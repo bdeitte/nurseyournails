@@ -78,21 +78,6 @@
       }
     ]
   },
-  "foot-care/mobile-foot-care-polish": {
-    "source": "assets/images/foot-care/mobile-foot-care-polish.png",
-    "sourceWidth": 1062,
-    "sourceHeight": 774,
-    "variants": [
-      {
-        "width": 400,
-        "path": "assets/images/foot-care/mobile-foot-care-polish-400.webp"
-      },
-      {
-        "width": 800,
-        "path": "assets/images/foot-care/mobile-foot-care-polish-800.webp"
-      }
-    ]
-  },
   "foot-care/mobile-foot-care": {
     "source": "assets/images/foot-care/mobile-foot-care.png",
     "sourceWidth": 3581,
@@ -109,25 +94,6 @@
       {
         "width": 1200,
         "path": "assets/images/foot-care/mobile-foot-care-1200.webp"
-      }
-    ]
-  },
-  "foot-care/mobile-pedicure": {
-    "source": "assets/images/foot-care/mobile-pedicure.png",
-    "sourceWidth": 1402,
-    "sourceHeight": 1122,
-    "variants": [
-      {
-        "width": 400,
-        "path": "assets/images/foot-care/mobile-pedicure-400.webp"
-      },
-      {
-        "width": 800,
-        "path": "assets/images/foot-care/mobile-pedicure-800.webp"
-      },
-      {
-        "width": 1200,
-        "path": "assets/images/foot-care/mobile-pedicure-1200.webp"
       }
     ]
   },
@@ -742,6 +708,17 @@
       {
         "width": 400,
         "path": "assets/images/my-business/service-area-map-400.webp"
+      }
+    ]
+  },
+  "products/akzentz": {
+    "source": "assets/images/products/akzentz.png",
+    "sourceWidth": 625,
+    "sourceHeight": 179,
+    "variants": [
+      {
+        "width": 400,
+        "path": "assets/images/products/akzentz-400.webp"
       }
     ]
   },
